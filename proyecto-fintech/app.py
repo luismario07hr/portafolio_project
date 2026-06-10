@@ -34,3 +34,6 @@ cliente1.asginar_credito(credito01)
 for credito in cliente1.creditos:
     print(credito)
     print(f"Comision: {credito.calcular_comision()}")
+    
+    
+print ("hello world")
